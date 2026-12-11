@@ -1,0 +1,9 @@
+[package]
+name = "gta-6-vodka-preflight"
+version = "0.5.6"
+edition = "2021"
+description = "NVIDIA RTX D3D12 preflight and shader-heap checker for VODKA"
+
+[[bin]]
+name = "vodka-preflight"
+path = "src/main.rs"

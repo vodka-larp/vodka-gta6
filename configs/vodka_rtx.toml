@@ -1,0 +1,12 @@
+[runtime]
+d3d12_agility_sdk = "1.620.2"
+shader_model = "6.6"
+resource_binding_tier = 3
+elevated_nvidia_shader_heap = true
+avoid_dxgi_reset_0x887a0005 = true
+
+[upscaling]
+backend = "nvidia_streamline_dlss"
+frame_generation = true
+reflex_low_latency = "boost"
+dualsense_adaptive_triggers = true
